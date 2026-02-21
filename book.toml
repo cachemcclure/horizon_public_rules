@@ -1,0 +1,24 @@
+[book]
+title = "Horizon RPG System"
+authors = ["Tavern Team"]
+description = "A rules-lite tabletop RPG system featuring runic inscriptions and seven elemental domains."
+language = "en"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "rust"
+preferred-dark-theme = "ayu"
+git-repository-url = "https://github.com/cachemcclure/horizon_public_rules"
+edit-url-template = "https://github.com/cachemcclure/horizon_public_rules/edit/main/src/{path}"
+additional-css = []
+
+[output.html.search]
+enable = true
+limit-results = 30
+use-hierarchical = true
+
+[output.html.fold]
+enable = true
+level = 1
